@@ -2,7 +2,7 @@
 /* MEMBER 1 - HEADER DESIGN */
 
 .member-portfolio-shell {
-    --member-accent: #7774f5;
+    --member-accent: #830000;
     --member-ink: #17182b;
     --member-muted: #73758a;
     color: var(--member-ink);
@@ -17,7 +17,7 @@
 /* FIXED HEADER */
 .member-header {
     position: fixed;
-    top: 30px;
+    top: 20px;
     left: 0;
     z-index: 9999;
     width: 100%;
